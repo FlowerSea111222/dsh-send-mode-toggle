@@ -1,5 +1,7 @@
 # dsh-send-mode-toggle
 
+**简体中文** | [English](README.en.md)
+
 给 DeepSeek Harness（DSH）的输入框左下角加一个发送方式按钮：点一下就在 **插话发送（Steer）** 和 **排队发送（Queue）** 之间切换，不用再进设置里改。
 
 ![插话发送](docs/images/steer.png)

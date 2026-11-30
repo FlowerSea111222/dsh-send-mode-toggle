@@ -1,5 +1,7 @@
 # dsh-send-mode-toggle
 
+[简体中文](README.md) | **English**
+
 Adds a send-mode button to the lower-left of the DeepSeek Harness (DSH) composer: one click switches between **Steer** and **Queue**, without opening Settings.
 
 ![Steer](docs/images/steer.png)
