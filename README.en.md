@@ -8,6 +8,8 @@ Adds a send-mode button to the lower-left of the DeepSeek Harness (DSH) composer
 
 ![Queue](docs/images/queue.png)
 
+*Screenshots are from the Chinese UI. The button label follows DSH's interface language automatically — English locales are bundled (`locale/en.json`), so an English UI shows "Steer send" / "Queue send" with matching tooltips and failure messages.*
+
 ## Why
 
 In DSH, whether plain Enter steers a running agent or queues the message is a setting (Settings → Conversation → Enter while running) buried in a panel. To flip it for the current conversation you either open Settings or remember the inverted `Ctrl+Enter` semantics.
