@@ -1,0 +1,3 @@
+- insert:
+    - id: send-mode-toggle
+      name: '@local/dsh-send-mode-toggle'

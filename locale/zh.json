@@ -1,0 +1,9 @@
+{
+  "steer": "插话发送",
+  "queue": "排队发送",
+  "steerHint": "当前为插话发送，点击切换为排队发送。仅影响运行中的对话；Ctrl/Cmd+Enter 使用相反方式。",
+  "queueHint": "当前为排队发送，点击切换为插话发送。仅影响运行中的对话；Ctrl/Cmd+Enter 使用相反方式。",
+  "unavailable": "发送方式设置暂不可用",
+  "writeFailed": "设置写入失败，请重试",
+  "toggle": "切换发送方式"
+}

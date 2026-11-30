@@ -1,0 +1,9 @@
+{
+  "steer": "Steer",
+  "queue": "Queue",
+  "steerHint": "Steering is on. Click to queue messages while the agent is running. Ctrl/Cmd+Enter uses the opposite mode.",
+  "queueHint": "Queueing is on. Click to steer the agent while it is running. Ctrl/Cmd+Enter uses the opposite mode.",
+  "unavailable": "Send-mode setting is unavailable",
+  "writeFailed": "Could not save the setting; try again",
+  "toggle": "Toggle send mode"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "@local/dsh-send-mode-toggle",
+  "version": "1.0.0",
+  "description": "在 DSH 输入框左下角一键切换插话发送与排队发送。",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "FlowerSea111222",
+    "url": "https://github.com/FlowerSea111222"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FlowerSea111222/dsh-send-mode-toggle.git"
+  },
+  "homepage": "https://github.com/FlowerSea111222/dsh-send-mode-toggle#readme",
+  "bugs": {
+    "url": "https://github.com/FlowerSea111222/dsh-send-mode-toggle/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "composer",
+    "steer",
+    "queue"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  }
+}
